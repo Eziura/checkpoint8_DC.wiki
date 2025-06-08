@@ -43,7 +43,7 @@ hornearBizcocho
 function hornearBizcocho() {
     return new Promise((resolve, reject) => {
         setTimeout(() => {
-            const exito = Math.random() > 0.3; // 70% de éxito
+            const exito = Math.random() > 0.25;
             if (exito) {
                 resolve("Después de esperar, el bizcocho está perfecto.");
             } else {
