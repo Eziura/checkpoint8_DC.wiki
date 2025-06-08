@@ -127,3 +127,42 @@ pasta 2
 ## Bucle `while`
 
 En un bucle while, el código se ejecuta mientras una condición siga siendo verdadera. La condición se evalúa antes de cada nueva iteración. Cuando la condición es falsa, se deja de ejecutar. A diferencia del bucle for, este se utiliza cuando no sabes cuantas veces se va a ejecutar, porque la condición va cambiando. En este caso se coloca un contador antes de comenzar con el bloque del bucle. Vamos a imprimir los números del 0 al 5:
+
+```
+let i = 0;
+while (i < 6) {
+	console.log(i);
+	i++;
+}
+```
+Output:
+```
+0
+1
+2
+3
+4
+5
+```
+Como se puede observar, es muy similar al bloque for anterior para imprimir estos números, con la diferencia de el contador se inicia fuera y antes del bucle while y el incremento se realiza dentro del cuerpo.
+
+## Bucle do…while:
+
+Este bucle es muy similar al while, pero mientras en el while primero se mira la condición, en do…while siempre se ejecuta mínimo una vez porque la condición se evalua después de la primera ejecución. Es decir, en un bucle while, se podría ver una condición falsa y no recorrer ni una sola vez el bucle, pero en do…while siempre se va a hacer una primera ejecución. En este caso, la sintáxis es:
+
+```
+let i = 0;
+do {
+	console.log(i);
+	i++;
+} while (i < 6)
+```
+Output:
+```
+0
+1
+2
+3
+4
+5
+```
