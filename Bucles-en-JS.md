@@ -12,13 +12,13 @@ JavaScript ofrece tres tipos principales de bucles:
 Los bucles for son útiles cuando se conoce la cantidad exacta de veces que se quiere repetir el bloque de código. Un uso común del bucle for es por ejemplo recorrer una lista, o también repetir una acción un número de veces especificado. 
 La sintaxis del bloque for empieza con la palara for y un paréntesis. En este paréntesis, de forma general, se comienza con una inicialización que se ejecuta únicamente al empezar el bloque el loop, continúa con la condición de que queremos que se cumpla, y termina con un incremento que se ejecuta cada vez que se completa un loop. Esto va seguido de llaves donde se encuentra la tarea que se quiere repetir. Esta es la estructura básica.
 
-### Sintaxis básica
+Sintaxis básica:
+
 ```javascript
 for (inicialización; condición; incremento) {
   // Código a repetir
 }
 ```
-### Ejemplos del bucle `for`
 
 Vamos a ver dos ejemplos básicos. En el primero vamos a imprimir los números del 0 al 5. Para ello, se va a comenzar inicializando la variable control con un valor inicial de 0 (let i = 0). Posteriormente se indica la condición, en este caso la condición es que el valor i sea menor que 6 (i < 6). Este apartado lo que hace es repetir el bloque de código dentro de las llaves hasta que i deje de ser menor que 6, es decir, cuando llegue a 6 el bucle se para y en caso de que hubiese más código, saldría del bucle y continuaría con las líneas siguientes. El tercer apartado de dentro del paréntesis es i++. Esta expresión se ejecuta cada vez que finaliza un bucle, es decir, cada vez que se termine de hacer una vez la tarea, se ejecuta este apartado, en este caso incrementa i en una unidad. Si no tuviésemos esta expresión, el valor de i seguiría siendo 0 y el bloque de código se ejecutaría de forma infinita. En este caso, como queremos imprimir los valores del 0 al 5, la tarea seria un console.log de i, ya que i es el número que queremos mostrar:
 
