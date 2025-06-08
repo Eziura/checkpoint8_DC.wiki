@@ -11,7 +11,32 @@ Vamos a continuar con el mismo ejemplo del bizcocho en el horno para ver el uso 
 
 Ejemplo anterior con .then() y .catch():
 ```
+const hornearBizcocho = new Promise((resolve, reject) => {
+    setTimeout(() => {
+        const exito = Math.random() > 0.25; //Aquí está la probabilidad del 75%
+        if (exito) {
+            resolve("Después de esperar, el bizcocho está perfecto.");
+        } else {
+            reject("Oh no, después de esperar el bizcocho está quemado.");
+        }
+    }, 2000); // Le damos 2 segundos
+});
+
+console.log("El bizcocho está en el horno...");  //Este mensaje aparece primero
+
+hornearBizcocho
+    .then(resultado => {
+        console.log(resultado);
+    })
+    .catch(error => {
+        console.error(error);
+    });
+
+// Como es al azar, al esperar 2 segundos la consola puede retornar cualquiera de estas:
+// Si exito = true: "¡El bizcocho salió perfecto después de esperar!"
+// Si exito = false: "¡Se quemó el bizcocho tras esperar!"
 ```
+
 Ejemplo con async y await:
 
 ```
