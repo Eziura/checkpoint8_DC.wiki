@@ -1,6 +1,6 @@
 # ¿Qué es una función flecha?
 
-## Definición
+## Definición y ejemplos
 
 Una función es un bloque de códigos que realiza una tarea específica. Son instrucciones reutilizables que se ejecutan al llamar o invocar la función. Es decir, cuando se va a hacer una tarea de forma repetitiva en el código, en vez de repetir todo el rato las instrucciones, se reutilizan las creadas dentro de la función.
 
@@ -11,8 +11,6 @@ let nombreVariable = (parametros de la función) => {
 	//cuerpo de la función a ejecutar
 };
 ```
-
-## Ejemplos
 
 Por ejemplo, si queremos una función que diga buenos días:
 
