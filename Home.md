@@ -6,7 +6,7 @@ Esta es una guía para ayudar a comprender varios conceptos de JavaScript con in
 
 - [¿Qué tipo de bucles hay en JS?](Bucles-en-JS#que-tipo-de-bucles-hay-en-js)
 - [¿Cuáles son las diferencias entre const, let y var?](Const-Let-Var#cuales-son-las-diferencias-entre-const-let-y-var)
-- [¿Qué es una función de flecha?](Funcion-Flecha#que-es-una-funcion-de-flecha)
+- [¿Qué es una función de flecha?](Función-Flecha#que-es-una-funcion-de-flecha)
 - [¿Qué es la deconstrucción de variables?](Deconstruccion-Variables#que-es-la-deconstruccion-de-variables)
 - [¿Qué hace el operador de extensión en JS?](Operador-Extension#que-hace-el-operador-de-extension-en-js)
 - [¿Qué es la programación orientada a objetos?](POO-JS#que-es-la-programacion-orientada-a-objetos)
