@@ -4,7 +4,7 @@ Esta es una guía para ayudar a comprender varios conceptos de JavaScript con in
 
 ## Índice
 
-- [¿Qué tipo de bucles hay en JS?](#que-tipo-de-bucles-hay-en-js)
+- [¿Qué tipo de bucles hay en JS?](Bucles-en-JS#que-tipo-de-bucles-hay-en-js)
 - [¿Cuáles son las diferencias entre const, let y var?](#cuales-son-las-diferencias-entre-const-let-y-var)
 - [¿Qué es una función de flecha?](#que-es-una-funcion-de-flecha)
 - [¿Qué es la deconstrucción de variables?](#que-es-la-deconstruccion-de-variables)
