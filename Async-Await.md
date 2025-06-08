@@ -55,7 +55,7 @@ function hornearBizcocho() {
 
 //Se comienza con async al principio de la función
 async function prepararBizcocho() {
-    console.log("El bizcocho está en el horno.");
+    console.log("El bizcocho está en el horno...");
     try {
         const resultado = await hornearBizcocho();
         console.log(resultado);
