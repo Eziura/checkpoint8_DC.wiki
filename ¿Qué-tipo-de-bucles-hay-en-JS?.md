@@ -1,4 +1,4 @@
-# Bucles en JavaScript
+# ¿Qué tipo de bucles hay en JS?
 
 ## Concepto de bucle
 
