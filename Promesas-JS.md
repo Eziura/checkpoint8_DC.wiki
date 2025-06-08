@@ -10,9 +10,9 @@ Primero, vamos a recordar qué significa la asincronía. Cuando el programa encu
 ## Estados de promesa
 
 Una promesa puede tener tres estados:
-1. Pentiente (pending): Estado inicial en el que la operación asíncrona no ha finalizado.
-1. Cumplida (fullfilled o resolved): Aquí la operación asíncrona se ha cumplido exitosamente y la promesa devuelve un valor.
-1. Rechazada (rejected): En este caso, la operación asíncrona ha fallado y la respuesta de la promesa es la razón del error que ha sucedido.
+1. **Pentiente (pending):** Estado inicial en el que la operación asíncrona no ha finalizado.
+1. **Cumplida (fullfilled o resolved):** Aquí la operación asíncrona se ha cumplido exitosamente y la promesa devuelve un valor.
+1. **Rechazada (rejected):** En este caso, la operación asíncrona ha fallado y la respuesta de la promesa es la razón del error que ha sucedido.
 Cuando la promesa pasa al estado de cumplida o rechazada, se considera que ya se ha resuelto y su estado no va a volver a cambiar.
 
 ## Métodos principales
