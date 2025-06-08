@@ -1,6 +1,5 @@
 # Bucles en JavaScript
 
-## Concepto
 Un bucle (o *loop* en inglés) es un bloque de código que se ejecuta repetidamente hasta que se cumple una condición específica o mientras la condición sea verdadera. Son herramientas fundamentales para automatizar tareas repetitivas.
 
 JavaScript ofrece tres tipos principales de bucles:
