@@ -1,4 +1,4 @@
-#¿Qué es la deconstrucción de variables?
+# ¿Qué es la deconstrucción de variables?
 
 La deconstrucción de variables es una foma de extraer arrays o propiedades de los objetos y asignarlos a variables de forma individual. Vamos a seguir con el objeto persona anterior como ejemplo y vamos a ver cómo se extraen los datos con y sin deconstrucción de objetos:
 Esta sería la forma de hacerlo sin usar la deconstrucción de variables:
