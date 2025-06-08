@@ -1,0 +1,14 @@
+# Guía de conceptos de JavaScript
+
+Esta es una guía para ayudar a comprender varios conceptos de JavaScript con información y ejemplos.
+
+## Índice
+
+- [¿Qué tipo de bucles hay en JS?](#que-tipo-de-bucles-hay-en-js)
+- [¿Cuáles son las diferencias entre const, let y var?](#cuales-son-las-diferencias-entre-const-let-y-var)
+- [¿Qué es una función de flecha?](#que-es-una-funcion-de-flecha)
+- [¿Qué es la deconstrucción de variables?](#que-es-la-deconstruccion-de-variables)
+- [¿Qué hace el operador de extensión en JS?](#que-hace-el-operador-de-extension-en-js)
+- [¿Qué es la programación orientada a objetos?](#que-es-la-programacion-orientada-a-objetos)
+- [¿Qué es una promesa en JS?](#que-es-una-promesa-en-js)
+- [¿Qué hacen async y await por nosotros?](#que-hacen-async-y-await-por-nosotros)
