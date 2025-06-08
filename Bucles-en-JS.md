@@ -56,7 +56,7 @@ pasta
 En este caso, la condición en vez de ser un número fijo (por si se desconoce la longitud de la lista o se modifica) es la longitud de la lista usando length, el cual te devuelve la longitud exacta de la lista. Es decir, el tamaño de la lista es de 3, por lo tanto, comienza desde 0 que listaCompra[0] es el índice de patatas, y termina en listaCompra[2] que en este caso es pasta, y cuando i=3 termina de ejecutarse el bucle. Así conseguimos imprimir cada uno de los elementos de la lista usando el bucle for.
 Además del bucle for clásico también existen variantes más actuales: for...of, for...in. 
 
-### Bucle `for...of`:
+### Bucle `for...of`
 
 Este tipo de bucle se usa para recorrer objetos iterables como arrays o strings. Es interesante cuando lo que te interesa es el valor del elemento, pero no su índice. Vamos a tomar de base la lista anterior listaCompra. Para imprimir cada uno de los elementos se haría de la siguiente forma:
 
@@ -74,7 +74,7 @@ pasta
 
 Dentro del paréntesis del for, const compra es una variable temporal, es decir, sólo existe en el bucle for mientras está ejecutándose, no es una variable que se pueda llamar desde el exterior del bucle. Esta es la que va a contener el valor del elemento que se itera. Of es una palabra clave, con esta defines que quieres iterar sobre los valores de la lista y no sobre los índices, como se hace con i en el bucle clásico, ni sobre claves de objetos. De esta forma evitas usar un contador e iteras hasta que se terminen los valores sin tener que definir el final, como por ejemplo length en el caso clásico.
 
-### Bucle `for...in`: 
+### Bucle `for...in`
 
 Este bucle, a diferencia del anterior, se usa mayoritariamente en objetos para recorrer sus propiedades. Por ejemplo, vamos a crear un objeto de coche:
 
@@ -97,7 +97,7 @@ año: 2018
 
 Como se puede observar, se puede imprimir tanto la clave (key) como el valor de la clave (coche[key]) iterando sobre el objeto.
 
-### Método `forEach`:
+### Método `forEach`
 
 Además de estos bucles, hay un método propio de arrays llamado forEach que, a pesar de no ser un bucle como tal, cumple una función similar y es muy utilizado para recorrer los elementos de un array, ejecuntando una función callback por cada elemento. Siguiendo con la lista de la compra, se puede realizar tanto con una arrow function o function y se pueden conseguir tanto los elementos como sus índices:
 
