@@ -9,7 +9,7 @@ Gracias a estas palabras, no hace falta usar múltiples encadenamientos con .the
 
 Vamos a continuar con el mismo ejemplo del bizcocho en el horno para ver el uso de async y await. En este caso, en lugar de usar .then() y .catch(), se usan try y catch. 
 
-Ejemplo anterior con .then() y .catch():
+* Ejemplo anterior con .then() y .catch():
 ```
 const hornearBizcocho = new Promise((resolve, reject) => {
     setTimeout(() => {
@@ -37,7 +37,7 @@ hornearBizcocho
 // Si exito = false: "¡Se quemó el bizcocho tras esperar!"
 ```
 
-Ejemplo con async y await:
+* Ejemplo con async y await:
 
 ```
 function hornearBizcocho() {
